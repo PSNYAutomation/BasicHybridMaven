@@ -40,6 +40,8 @@ public class RegistrationTest extends Base {
 		driver = openBrowserLaunchApp(prop.getProperty("browserName"));
 	}
 
+	// This test is failing most of the time. I need to find out the cause 
+	
 	@Test(priority = 1)
 	public void registerWithMandatoryFields() {
 		loginPage = new LoginPage(driver);
